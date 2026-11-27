@@ -1,0 +1,15 @@
+# Build output
+/target/
+
+# Original game files: copyrighted, never committed
+*.swf
+*.apk
+
+# Python caches of the tools
+__pycache__/
+
+# Anything extracted or decompiled from the originals (never published)
+/Tools/work/
+/decompiled/
+
+RELEASE_NOTES.md
